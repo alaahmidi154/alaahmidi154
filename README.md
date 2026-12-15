@@ -4,7 +4,7 @@
 
 <p>
   <a href="https://www.linkedin.com/in/alaa-hmidi/"><img src="https://img.shields.io/badge/LinkedIn-2F4A63?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:Elhmidialaa@gmail.com"><img src="https://img.shields.io/badge/Email-5B91A3?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:elhmidialaa@gmail.com"><img src="https://img.shields.io/badge/Email-5B91A3?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://github.com/alaahmidi154/alaahmidi154/raw/main/Alaa_Hmidi_Resume.pdf"><img src="https://img.shields.io/badge/Resume-CFEAE0?style=for-the-badge&logo=readdotcv&logoColor=131B2B" alt="Resume"/></a>
 </p>
 
